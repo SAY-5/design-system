@@ -74,3 +74,12 @@ export type { MenuProps, MenuItemProps } from './Menu'
 
 export { Autocomplete } from './Autocomplete'
 export type { AutocompleteProps } from './Autocomplete'
+
+export { Dialog } from './Dialog'
+export type {
+  DialogActionsProps,
+  DialogContentProps,
+  DialogHeaderProps,
+  DialogProps,
+  DialogTitleProps,
+} from './Dialog'
